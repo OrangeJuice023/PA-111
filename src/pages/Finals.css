@@ -1,0 +1,158 @@
+/* Finals Page Styles */
+
+.finals-page {
+  background-color: var(--bg-primary, #F8F6F0);
+  min-height: 100vh;
+  padding: 2.5rem 0 4rem;
+}
+
+.finals-page .page-header {
+  margin-bottom: 1.5rem;
+}
+
+.finals-page .page-header .badge {
+  display: inline-block;
+  background-color: var(--accent-light, #DCE5D5);
+  color: var(--accent-primary, #596B50);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid rgba(89, 107, 80, 0.2);
+  margin-bottom: 1rem;
+}
+
+.finals-page .page-header h1 {
+  margin: 0 0 0.75rem;
+}
+
+.finals-page .subtitle {
+  font-size: 1.05rem;
+  color: var(--text-secondary, #6C7067);
+  line-height: 1.65;
+  max-width: 70ch;
+}
+
+.finals-page .subtitle code {
+  font-size: 0.9em;
+  background-color: var(--bg-secondary, #EDE7DA);
+  border: 1px solid var(--border-color, #D9D2C5);
+  border-radius: 4px;
+  padding: 0.1rem 0.4rem;
+}
+
+.finals-note {
+  background-color: #FFFDF8;
+  border: 1px solid var(--border-color, #D9D2C5);
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--text-secondary, #6C7067);
+  margin-bottom: 2.5rem;
+  max-width: none;
+}
+
+.finals-group {
+  margin-bottom: 2.5rem;
+}
+
+.finals-group-header {
+  margin-bottom: 1.25rem;
+}
+
+.finals-group-header h2 {
+  font-size: 1.4rem;
+  margin: 0 0 0.25rem;
+}
+
+.finals-group-header p {
+  font-size: 0.95rem;
+  color: var(--text-secondary, #6C7067);
+  margin: 0;
+}
+
+.finals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.finals-card {
+  background-color: #FFFDF8;
+  border: 1px solid var(--border-color, #D9D2C5);
+  border-radius: 8px;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+}
+
+.finals-card .card-top {
+  margin-bottom: 1rem;
+}
+
+.finals-card .division-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-primary, #596B50);
+  background-color: var(--accent-light, #DCE5D5);
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+}
+
+.finals-card .card-top h3 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.finals-card .card-desc {
+  font-size: 0.93rem;
+  line-height: 1.6;
+  color: var(--text-secondary, #6C7067);
+  margin-bottom: 1.25rem;
+  flex-grow: 1;
+}
+
+.finals-card .card-meta {
+  font-size: 0.8rem;
+  color: var(--text-secondary, #6C7067);
+  border-top: 1px dashed var(--border-color, #D9D2C5);
+  padding-top: 0.75rem;
+  margin-bottom: 1.25rem;
+  font-style: italic;
+  word-break: break-word;
+}
+
+.finals-card .card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.finals-card .card-link {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--accent-primary, #596B50);
+  text-decoration: none;
+}
+
+.finals-card .card-link:hover {
+  text-decoration: underline;
+}
+
+.finals-card .card-link-sub {
+  font-size: 0.85rem;
+  color: var(--text-secondary, #6C7067);
+}
+
+.finals-back {
+  margin-top: 1rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-color, #D9D2C5);
+}

@@ -6,6 +6,7 @@ const NAV_ITEMS = [
   { to: '/', label: 'Home', end: true },
   { to: '/syllabus', label: 'Syllabus' },
   { to: '/reviewer', label: 'Canonical Reviewer' },
+  { to: '/finals', label: 'Finals' },
   { to: '/essay-questions', label: 'Possible Essay Exam Questions' },
   { to: '/connections', label: 'Concept Connections' },
   { to: '/essay', label: 'Essay Practice' },

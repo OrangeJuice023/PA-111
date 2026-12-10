@@ -17,9 +17,12 @@ export default function Home() {
             </p>
             <div className="hero-buttons">
               <Link to="/reviewer" className="btn btn-primary">
-                📖 Open Canonical Reviewer
+                Midterms Compartment
               </Link>
-              <Link to="/essay-questions" className="btn btn-primary-alt">
+              <Link to="/finals" className="btn btn-primary-alt">
+                Finals Compartment
+              </Link>
+              <Link to="/essay-questions" className="btn btn-outline">
                 ✍️ Possible Essay Exam Questions
               </Link>
               <Link to="/syllabus" className="btn btn-outline">

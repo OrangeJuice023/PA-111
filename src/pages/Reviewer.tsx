@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Marked, Renderer } from 'marked';
 import markedKatex from 'marked-katex-extension';
 import 'katex/dist/katex.min.css';
@@ -121,9 +122,10 @@ export default function Reviewer() {
               Evolution of Management Thought, Metaphors of Organization, and Functions of Administration.
             </p>
             <p className="scope-cutoff-note">
-              <strong>Exam scope:</strong> the confirmed cutoff is Peter F. Drucker&apos;s Management by Objectives (II-C.7).
-              Sections after it are kept for later exams and marked{' '}
-              <span className="scope-badge">Possible not included in the exam</span>
+              <strong>Exam scope:</strong> this is the Midterms compartment — the confirmed cutoff is Peter F. Drucker&apos;s Management by Objectives (II-C.7).
+              Sections after it are kept for finals and marked{' '}
+              <span className="scope-badge">Possible not included in the exam</span>.{' '}
+              Browse the finals topics in the <Link to="/finals">Finals compartment</Link>.
             </p>
             <div className="quick-jump-bar">
               <span className="quick-label">Jump to:</span>
