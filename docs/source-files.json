@@ -93,6 +93,19 @@
         "id": "finals-12-leadership",
         "title": "[PA 111] 12 Leadrership.pdf",
         "type": "pdf"
+      },
+      {
+        "id": "finals-raw-notes",
+        "title": "PA 111 finals_raw notes.pdf",
+        "type": "pdf",
+        "committed": true,
+        "extracts": ["docs/finals/FINALS_RAW_EXTRACT.txt", "docs/finals/FINALS_RAW_REFLOW.txt"]
+      },
+      {
+        "id": "finals-topic-guidance",
+        "title": "AI_read this_list of topics for Guidance.txt",
+        "type": "txt",
+        "committed": true
       }
     ]
   }

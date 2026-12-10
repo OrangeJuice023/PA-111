@@ -32,7 +32,7 @@ pm run build
 - Source files live in two compartments under source-materials/ (preserved, never delete):
   - `midterms/` — Midterms sources (exam cutoff: Drucker MBO). See docs/SOURCE_AUDIT.md.
   - `finals/` — Finals slide-photo PDFs, local-only (see .gitignore). See docs/finals/FINALS_INDEX.md.
-- App compartments: Midterms (`/reviewer`, `/syllabus`, `/essay-questions`) and Finals (`/finals`, indexed from `src/data/finals.ts`).
+- App compartments: Midterms (`/reviewer`, `/syllabus`, `/essay-questions`) and Finals (`/finals`, indexed from `src/data/finals.ts`; `/finals-essay-questions`, banked in `src/data/finalsQuestions.ts` with 14 model answers).
 
 ## Notes
 Questions/answers are practice material, not predictions of actual exam. Distinguish prescribed vs supplementary content.

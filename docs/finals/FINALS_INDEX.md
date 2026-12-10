@@ -6,14 +6,39 @@
 
 ## Format notes
 
-- All 12 files are **image-only PDFs** (photos of a study board with printed slide
-  thumbnails pinned to it). `pypdf` extracts **zero text characters** from every file.
-- Each PDF opens with a **blank cover page**; the content photos start on page 2.
+- The 12 slide-deck files are **image-only PDFs** (photos of a study board with
+  printed slide thumbnails pinned to it). `pypdf` extracts **zero text characters**
+  from every one of them.
+- Each slide PDF opens with a **blank cover page**; the content photos start on page 2.
 - Total size is **~617 MB** across 31 pages. File `1 Organizational Metaphors`
-  (151 MB) exceeds GitHub's 100 MB per-file limit, so the raw PDFs are kept
+  (151 MB) exceeds GitHub's 100 MB per-file limit, so the slide PDFs are kept
   **local-only** (see `.gitignore`) until a hosting decision is made.
 - Original filenames are preserved verbatim, including the `Leadrership` typo in
   file 12. Do not rename without asking the owner.
+
+## Text-based sources (committed to git)
+
+| File | Size | Content |
+| --- | --- | --- |
+| `PA 111 finals_raw notes.pdf` | 597 KB | 65-page text-based transcription of the slide decks, all 12 topics. Extracted to `docs/finals/FINALS_RAW_EXTRACT.txt` (raw, one-word-per-line) and `docs/finals/FINALS_RAW_REFLOW.txt` (reflowed for reading). Grounds the finals essay bank in `src/data/finalsQuestions.ts`. |
+| `AI_read this_list of topics for Guidance.txt` | 306 B | Authoritative 12-topic finals coverage list. |
+
+### Raw-notes page map
+
+| PDF pages | Topic |
+| --- | --- |
+| 1–20 | 1. Organizational Metaphors |
+| 21–24 | 2. Group Theory |
+| 25–27 | 3. Features of a Successful Group |
+| 28–31 | 4. Defining Organizational Culture |
+| 32–35 | 5. Nature and Purpose of Planning |
+| 36–42 | 6. Decision Making |
+| 43–46 | 7. Policy, Program, Project Implementation |
+| 47–48 | 8. Implementation as Enforcement |
+| 49–54 | 9. Monitoring |
+| 55–60 | 10. Evaluation |
+| 61–63 | 11. Change |
+| 64–65 | 12. Leadership |
 
 ## Topic inventory
 

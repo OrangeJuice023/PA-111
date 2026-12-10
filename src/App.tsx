@@ -8,6 +8,7 @@ import EssayPractice from './pages/EssayPractice'
 import EssayQuestions from './pages/EssayQuestions'
 import Reviewer from './pages/Reviewer'
 import Finals from './pages/Finals'
+import FinalsEssayQuestions from './pages/FinalsEssayQuestions'
 import TheorySynthesis from './pages/TheorySynthesis'
 import NotFound from './pages/NotFound'
 
@@ -19,6 +20,7 @@ function App() {
         <Route path="syllabus" element={<Syllabus />} />
         <Route path="reviewer" element={<Reviewer />} />
         <Route path="finals" element={<Finals />} />
+        <Route path="finals-essay-questions" element={<FinalsEssayQuestions />} />
         <Route path="topics/:topicId" element={<TopicPage />} />
         <Route path="connections" element={<ConceptConnections />} />
         <Route path="essay" element={<EssayPractice />} />

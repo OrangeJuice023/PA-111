@@ -2,6 +2,7 @@
 dist
 .DS_Store
 *.local
-# Finals PDFs are ~617 MB of image-only scans (one file exceeds GitHub's
-# 100 MB limit), so they stay local-only. See docs/finals/FINALS_INDEX.md.
-source-materials/finals/*.pdf
+# Finals slide-photo PDFs are ~617 MB of image-only scans (one file exceeds
+# GitHub's 100 MB limit), so they stay local-only. The text-based raw notes
+# PDF and guidance list ARE committed. See docs/finals/FINALS_INDEX.md.
+source-materials/finals/\[PA 111\] *.pdf

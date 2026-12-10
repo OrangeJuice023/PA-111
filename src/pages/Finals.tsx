@@ -17,11 +17,18 @@ export default function Finals() {
         </header>
 
         <p className="finals-note">
-          <strong>Scope note:</strong> the canonical reviewer and essay bank still follow
+          <strong>Scope note:</strong> the canonical reviewer still follows
           the midterms cutoff (Drucker MBO). Reviewer sections marked{' '}
           <span className="scope-badge">Possible not included in the exam</span> are the
           post-cutoff coverage most relevant to finals.
         </p>
+
+        <div className="finals-essay-cta">
+          <Link to="/finals-essay-questions" className="btn btn-primary-alt">
+            Finals Essay Questions & Model Answers
+          </Link>
+          <span className="finals-essay-sub">14 prompts with suggested answers, one per topic plus two integrative</span>
+        </div>
 
         {finalsGroups.map((group) => {
           const topics = getFinalsTopicsByGroup(group.id);
