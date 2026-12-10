@@ -2,3 +2,6 @@
 dist
 .DS_Store
 *.local
+# Finals PDFs are ~617 MB of image-only scans (one file exceeds GitHub's
+# 100 MB limit), so they stay local-only. See docs/finals/FINALS_INDEX.md.
+source-materials/finals/*.pdf

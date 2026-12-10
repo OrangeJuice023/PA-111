@@ -6,6 +6,12 @@
 **Audit Date:** October 2026 (revised 29 October 2026)  
 **Status:** Best available reconstruction from the local materials. Not every reviewer section is backed by lecture evidence; gaps are listed in Section 4.
 
+> **Relocation note (Dec 2026):** the four source files audited below moved to
+> `source-materials/midterms/` when the finals compartment
+> (`source-materials/finals/`, indexed in `docs/finals/FINALS_INDEX.md`) was added.
+> All `source-materials/<file>` references in this audit now mean
+> `source-materials/midterms/<file>`. Content is unchanged.
+
 ---
 
 ## 1. Source Inventory and Hierarchy of Authority

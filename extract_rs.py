@@ -1,5 +1,5 @@
 import docx
-d = docx.Document(r'D:\Documents\PA 111\source-materials\PA 111-Reading Set 1 (1).docx')
+d = docx.Document(r'D:\Documents\PA 111\source-materials\midterms\PA 111-Reading Set 1 (1).docx')
 text = []
 for p in d.paragraphs:
     text.append(p.text)

@@ -1,24 +1,99 @@
-﻿{
-  "docs": [
-    {
-      "id": "exam-reviewer",
-      "title": "PA 111 EXAM REVIEWER.pdf",
-      "type": "pdf"
-    },
-    {
-      "id": "notes",
-      "title": "PA 111 NOTES.pdf",
-      "type": "pdf"
-    },
-    {
-      "id": "reading-set-1",
-      "title": "PA 111-Reading Set 1 (1).docx",
-      "type": "docx"
-    },
-    {
-      "id": "consolidated-syllabus-aligned",
-      "title": "PA111_Consolidated_Notes_Syllabus_Aligned.pdf",
-      "type": "pdf"
-    }
-  ]
+{
+  "midterms": {
+    "folder": "source-materials/midterms",
+    "docs": [
+      {
+        "id": "exam-reviewer",
+        "title": "PA 111 EXAM REVIEWER.pdf",
+        "type": "pdf"
+      },
+      {
+        "id": "notes",
+        "title": "PA 111 NOTES.pdf",
+        "type": "pdf"
+      },
+      {
+        "id": "reading-set-1",
+        "title": "PA 111-Reading Set 1 (1).docx",
+        "type": "docx"
+      },
+      {
+        "id": "consolidated-syllabus-aligned",
+        "title": "PA111_Consolidated_Notes_Syllabus_Aligned.pdf",
+        "type": "pdf"
+      },
+      {
+        "id": "consolidated-reviewer-md",
+        "title": "PA111_CONSOLIDATED_REVIEWER.md",
+        "type": "md"
+      }
+    ]
+  },
+  "finals": {
+    "folder": "source-materials/finals",
+    "index": "docs/finals/FINALS_INDEX.md",
+    "note": "Raw PDFs are local-only (see .gitignore): ~617 MB total, image-only scans with no extractable text.",
+    "docs": [
+      {
+        "id": "finals-01-metaphors",
+        "title": "[PA 111] 1 Organizational Metaphors.pdf",
+        "type": "pdf"
+      },
+      {
+        "id": "finals-02-group-theory",
+        "title": "[PA 111] 2 Group Theory.pdf",
+        "type": "pdf"
+      },
+      {
+        "id": "finals-03-successful-group",
+        "title": "[PA 111] 3 Features Of A Successful Group.pdf",
+        "type": "pdf"
+      },
+      {
+        "id": "finals-04-culture",
+        "title": "[PA 111] 4 Defining Organizational Culture.pdf",
+        "type": "pdf"
+      },
+      {
+        "id": "finals-05-planning",
+        "title": "[PA 111] 5 The Nature - Purpose of Planning.pdf",
+        "type": "pdf"
+      },
+      {
+        "id": "finals-06-decision-making",
+        "title": "[PA 111] 6 Decision Making.pdf",
+        "type": "pdf"
+      },
+      {
+        "id": "finals-07-policy-implementation",
+        "title": "[PA 111] 7 Policy, Program, - Project Implementation.pdf",
+        "type": "pdf"
+      },
+      {
+        "id": "finals-08-enforcement",
+        "title": "[PA 111] 8 Implementation As Enforcement.pdf",
+        "type": "pdf"
+      },
+      {
+        "id": "finals-09-monitoring",
+        "title": "[PA 111] 9 Monitoring.pdf",
+        "type": "pdf"
+      },
+      {
+        "id": "finals-10-evaluation",
+        "title": "[PA 111] 10 Evaluation.pdf",
+        "type": "pdf"
+      },
+      {
+        "id": "finals-11-change",
+        "title": "[PA 111] 11 Change.pdf",
+        "type": "pdf"
+      },
+      {
+        "id": "finals-12-leadership",
+        "title": "[PA 111] 12 Leadrership.pdf",
+        "type": "pdf"
+      }
+    ]
+  }
 }

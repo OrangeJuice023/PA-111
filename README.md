@@ -29,7 +29,9 @@ pm run build
 
 ## Content
 - src/data/ contains structured content (divisions, topics, questions/answers). Keep academic content separate from UI.
-- Source files in source-materials/ (preserved). See docs/SOURCE_AUDIT.md.
+- Source files live in two compartments under source-materials/ (preserved, never delete):
+  - `midterms/` — Midterms sources (exam cutoff: Drucker MBO). See docs/SOURCE_AUDIT.md.
+  - `finals/` — Finals slide-photo PDFs, local-only (see .gitignore). See docs/finals/FINALS_INDEX.md.
 
 ## Notes
 Questions/answers are practice material, not predictions of actual exam. Distinguish prescribed vs supplementary content.

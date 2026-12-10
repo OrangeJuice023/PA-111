@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Marked, Renderer } from 'marked';
 import markedKatex from 'marked-katex-extension';
 import 'katex/dist/katex.min.css';
-import reviewerRaw from '../../source-materials/PA111_CONSOLIDATED_REVIEWER.md?raw';
+import reviewerRaw from '../../source-materials/midterms/PA111_CONSOLIDATED_REVIEWER.md?raw';
 import './Reviewer.css';
 
 // Math: $...$ inline and $$...$$ display, typeset with KaTeX. nonStandard lets inline math follow

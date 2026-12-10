@@ -1,5 +1,5 @@
 from pypdf import PdfReader
-r = PdfReader(r'D:\Documents\PA 111\source-materials\PA 111 EXAM REVIEWER.pdf')
+r = PdfReader(r'D:\Documents\PA 111\source-materials\midterms\PA 111 EXAM REVIEWER.pdf')
 text = []
 for i,p in enumerate(r.pages):
     t = p.extract_text()
