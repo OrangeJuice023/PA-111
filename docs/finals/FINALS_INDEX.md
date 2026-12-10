@@ -74,3 +74,15 @@
 2. OCR or manually transcribe slide text before authoring reviewer sections.
 3. Add a Finals compartment to the app (routes/content), flipping the
    Division III/IV scope badges from midterms-excluded to finals-included.
+
+## Compartment status (December 2026)
+
+- DONE: `/finals` is now a standalone **Finals Reviewer** — all 12 topics
+  arranged from `PA 111 finals_raw notes.pdf` in
+  `src/data/finalsReviewer.ts`, each with links to its essay questions.
+- DONE: the finals essay bank (`src/data/finalsQuestions.ts`) cites only
+  finals sources (`FIN` raw notes + `DECK` slide decks). Midterms keys
+  (RS1/CONS/NOTES/REV) were removed from the finals compartment.
+- The midterms reviewer (`/reviewer`) and finals reviewer (`/finals`) no
+  longer link into each other per-topic; only the compartment-level
+  cross-navigation buttons remain.

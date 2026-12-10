@@ -1,15 +1,25 @@
+/**
+ * Finals topic index — finals-only compartment.
+ *
+ * Each topic points at its own canonical finals reviewer section
+ * (`src/data/finalsReviewer.ts`, arranged from `PA 111 finals_raw notes.pdf`)
+ * and at the essay-bank questions that test it. Nothing here links into the
+ * midterms reviewer: the two compartments are fully separate.
+ */
 export interface FinalsTopic {
   id: string;
   num: number;
   title: string;
   group: string;
-  syllabusMapping: string;
+  /** Coverage line from the 12-topic finals guidance list. */
+  coverage: string;
   sourceFile: string;
-  /** Anchor into the canonical reviewer for overlapping coverage, if any. */
-  reviewerAnchor?: string;
-  reviewerLabel?: string;
-  /** True when the topic has no coverage in the current reviewer. */
-  slidesOnly?: boolean;
+  /** Pages in `PA 111 finals_raw notes.pdf`. */
+  rawPages: string;
+  /** Anchor id of this topic's section on the /finals reviewer page. */
+  reviewerId: string;
+  /** Essay-bank question ids covering this topic. */
+  essayIds: string[];
 }
 
 export const finalsGroups = [
@@ -51,116 +61,132 @@ export const finalsTopics: FinalsTopic[] = [
     num: 1,
     title: 'Organizational Metaphors',
     group: 'metaphors-culture',
-    syllabusMapping: 'Division III — Metaphors of Organization',
+    coverage: 'Finals 1 — Metaphors of organization',
     sourceFile: '[PA 111] 1 Organizational Metaphors.pdf',
-    reviewerAnchor: 'division-iii--metaphors-of-organization',
-    reviewerLabel: 'Division III: Metaphors',
+    rawPages: 'pp. 1–20',
+    reviewerId: 'fr01-metaphors',
+    essayIds: ['fq1', 'fq14'],
   },
   {
     id: 'f04-culture',
     num: 4,
     title: 'Defining Organizational Culture',
     group: 'metaphors-culture',
-    syllabusMapping: 'II-C / Schein-adjacent — Organizational culture',
+    coverage: 'Finals 4 — Schein: organizational culture',
     sourceFile: '[PA 111] 4 Defining Organizational Culture.pdf',
-    reviewerAnchor: 'c3-edgar-h-schein-organizational-culture-and-leadership',
-    reviewerLabel: 'Schein: Culture and Leadership',
+    rawPages: 'pp. 28–31',
+    reviewerId: 'fr04-culture',
+    essayIds: ['fq4', 'fq14'],
   },
   {
     id: 'f02-group-theory',
     num: 2,
     title: 'Group Theory',
     group: 'groups',
-    syllabusMapping: 'Finals-only — Groups',
+    coverage: 'Finals 2 — Groups (Cartwright & Zander)',
     sourceFile: '[PA 111] 2 Group Theory.pdf',
-    slidesOnly: true,
+    rawPages: 'pp. 21–24',
+    reviewerId: 'fr02-group-theory',
+    essayIds: ['fq2', 'fq14'],
   },
   {
     id: 'f03-successful-group',
     num: 3,
     title: 'Features Of A Successful Group',
     group: 'groups',
-    syllabusMapping: 'Finals-only — Groups',
+    coverage: 'Finals 3 — Shepherd’s five features',
     sourceFile: '[PA 111] 3 Features Of A Successful Group.pdf',
-    slidesOnly: true,
+    rawPages: 'pp. 25–27',
+    reviewerId: 'fr03-successful-group',
+    essayIds: ['fq3'],
   },
   {
     id: 'f05-planning',
     num: 5,
     title: 'The Nature - Purpose of Planning',
     group: 'planning-decisions',
-    syllabusMapping: 'Division IV — Planning (PIME)',
+    coverage: 'Finals 5 — Planning: 8 plan types, control loop, process',
     sourceFile: '[PA 111] 5 The Nature - Purpose of Planning.pdf',
-    reviewerAnchor: '42-planning-diagnostic-formulation-and-strategic-intent',
-    reviewerLabel: 'Reviewer 4.2: Planning',
+    rawPages: 'pp. 32–35',
+    reviewerId: 'fr05-planning',
+    essayIds: ['fq5', 'fq13'],
   },
   {
     id: 'f06-decision-making',
     num: 6,
     title: 'Decision Making',
     group: 'planning-decisions',
-    syllabusMapping: 'Finals-only — Decision making',
+    coverage: 'Finals 6 — Rational model, bounded rationality, uncertainty',
     sourceFile: '[PA 111] 6 Decision Making.pdf',
-    slidesOnly: true,
+    rawPages: 'pp. 36–42',
+    reviewerId: 'fr06-decision-making',
+    essayIds: ['fq6'],
   },
   {
     id: 'f07-policy-implementation',
     num: 7,
     title: 'Policy, Program, - Project Implementation',
     group: 'implementation',
-    syllabusMapping: 'Division IV — Implementation (PIME)',
+    coverage: 'Finals 7 — Implementation chain and perspectives',
     sourceFile: '[PA 111] 7 Policy, Program, - Project Implementation.pdf',
-    reviewerAnchor: '43-implementation-operational-mobilization-and-street-level-friction',
-    reviewerLabel: 'Reviewer 4.3: Implementation',
+    rawPages: 'pp. 43–46',
+    reviewerId: 'fr07-implementation',
+    essayIds: ['fq7', 'fq13'],
   },
   {
     id: 'f08-enforcement',
     num: 8,
     title: 'Implementation As Enforcement',
     group: 'implementation',
-    syllabusMapping: 'Division IV — Implementation (PIME)',
+    coverage: 'Finals 8 — Enforcement vs. compliance',
     sourceFile: '[PA 111] 8 Implementation As Enforcement.pdf',
-    reviewerAnchor: '43-implementation-operational-mobilization-and-street-level-friction',
-    reviewerLabel: 'Reviewer 4.3: Implementation',
+    rawPages: 'pp. 47–48',
+    reviewerId: 'fr08-enforcement',
+    essayIds: ['fq8'],
   },
   {
     id: 'f09-monitoring',
     num: 9,
     title: 'Monitoring',
     group: 'monitoring-evaluation',
-    syllabusMapping: 'Division IV — Monitoring (PIME)',
+    coverage: 'Finals 9 — Objectives, principles, measures, process',
     sourceFile: '[PA 111] 9 Monitoring.pdf',
-    reviewerAnchor: '44-monitoring-real-time-verification-and-variance-analysis',
-    reviewerLabel: 'Reviewer 4.4: Monitoring',
+    rawPages: 'pp. 49–54',
+    reviewerId: 'fr09-monitoring',
+    essayIds: ['fq9', 'fq13'],
   },
   {
     id: 'f10-evaluation',
     num: 10,
     title: 'Evaluation',
     group: 'monitoring-evaluation',
-    syllabusMapping: 'Division IV — Evaluation (PIME)',
+    coverage: 'Finals 10 — Purposes, criteria, methods, feedback',
     sourceFile: '[PA 111] 10 Evaluation.pdf',
-    reviewerAnchor: '45-evaluation-summative-impact-equity-and-unintended-consequences',
-    reviewerLabel: 'Reviewer 4.5: Evaluation',
+    rawPages: 'pp. 55–60',
+    reviewerId: 'fr10-evaluation',
+    essayIds: ['fq10', 'fq13'],
   },
   {
     id: 'f11-change',
     num: 11,
     title: 'Change',
     group: 'change-leadership',
-    syllabusMapping: 'Finals-only — Organizational change',
+    coverage: 'Finals 11 — Change vs. transition (Bridges)',
     sourceFile: '[PA 111] 11 Change.pdf',
-    slidesOnly: true,
+    rawPages: 'pp. 61–63',
+    reviewerId: 'fr11-change',
+    essayIds: ['fq11', 'fq14'],
   },
   {
     id: 'f12-leadership',
     num: 12,
     title: 'Leadership',
     group: 'change-leadership',
-    syllabusMapping: 'Finals-only — Leadership',
+    coverage: 'Finals 12 — Eight leadership approaches',
     sourceFile: '[PA 111] 12 Leadrership.pdf',
-    reviewerAnchor: 'c3-edgar-h-schein-organizational-culture-and-leadership',
-    reviewerLabel: 'Related: Schein on Leadership',
+    rawPages: 'pp. 64–65',
+    reviewerId: 'fr12-leadership',
+    essayIds: ['fq12', 'fq14'],
   },
 ];
 
@@ -168,4 +194,8 @@ export function getFinalsTopicsByGroup(groupId: string) {
   return finalsTopics
     .filter((t) => t.group === groupId)
     .sort((a, b) => a.num - b.num);
+}
+
+export function getFinalsTopicByNum(num: number) {
+  return finalsTopics.find((t) => t.num === num);
 }

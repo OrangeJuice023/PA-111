@@ -1,8 +1,25 @@
-import { useState, useMemo } from 'react'
+import { useState, useMemo, useEffect } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import { getAllFinalsQuestions, FINALS_SOURCE_LABELS } from '@/data/finalsQuestions'
 import type { FinalsEssayQuestion } from '@/data/finalsQuestions'
 import './EssayQuestions.css'
+
+/** Finals reviewer anchor per essay division (FINT integrative essays have none). */
+const REVIEWER_ANCHOR: Record<string, string | null> = {
+  F01: 'fr01-metaphors',
+  F02: 'fr02-group-theory',
+  F03: 'fr03-successful-group',
+  F04: 'fr04-culture',
+  F05: 'fr05-planning',
+  F06: 'fr06-decision-making',
+  F07: 'fr07-implementation',
+  F08: 'fr08-enforcement',
+  F09: 'fr09-monitoring',
+  F10: 'fr10-evaluation',
+  F11: 'fr11-change',
+  F12: 'fr12-leadership',
+  FINT: null,
+}
 
 // Answers use light Markdown emphasis (**bold**, *italic*); render it instead of showing the asterisks.
 function renderInline(text: string) {
@@ -29,6 +46,16 @@ export default function FinalsEssayQuestions() {
   const [difficultyFilter, setDifficultyFilter] = useState('')
   const [expanded, setExpanded] = useState<string[]>([])
   const [copiedId, setCopiedId] = useState<string | null>(null)
+
+  // Support deep links from the finals reviewer, e.g. /finals-essay-questions#fq5
+  useEffect(() => {
+    const hash = window.location.hash.slice(1)
+    if (hash) {
+      setTimeout(() => {
+        document.getElementById(hash)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      }, 100)
+    }
+  }, [])
 
   const toggleExpanded = (id: string) => {
     setExpanded((prev) => prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id])
@@ -72,13 +99,13 @@ export default function FinalsEssayQuestions() {
           <h1>Finals Essay Questions & Model Suggested Answers</h1>
           <p className="subtitle">
             Situational and integrative essay prompts covering the 12 finals topics plus two integrative
-            questions. Each prompt includes a complete suggested answer grounded in the finals slide decks
-            and raw notes, with references to the materials it draws on.
+            questions. Each prompt includes a complete suggested answer grounded only in your finals raw
+            notes (65 pages) and the 12 finals slide decks — no midterms content.
           </p>
           <p className="scope-summary">
             <strong>Finals scope:</strong> Organizational Metaphors, Groups, Culture, Planning,
             Decision Making, Implementation, Monitoring, Evaluation, Change, and Leadership.{' '}
-            Browse the topic index in the <Link to="/finals">Finals compartment</Link>.
+            Read the arranged notes in the <Link to="/finals">Finals Reviewer</Link>.
           </p>
           <div className="exam-disclaimer">
             <strong>Academic Notice:</strong> These questions and model answers are designed as comprehensive study and practice instruments.
@@ -185,8 +212,9 @@ export default function FinalsEssayQuestions() {
         <div className="questions-list">
           {filtered.map((q) => {
             const isExpanded = expanded.includes(q.id)
+            const reviewerAnchor = REVIEWER_ANCHOR[q.divisionId]
             return (
-              <article key={q.id} className="question-card">
+              <article key={q.id} id={q.id} className="question-card" style={{ scrollMarginTop: '1rem' }}>
                 {/* Header */}
                 <div className="question-card-header">
                   <div className="meta-pill-group">
@@ -202,6 +230,14 @@ export default function FinalsEssayQuestions() {
                       {q.theories.map((t, idx) => (
                         <span key={idx} className="theory-tag">{t}</span>
                       ))}
+                    </div>
+                  )}
+                  {reviewerAnchor && (
+                    <div className="theories-tag-group">
+                      <span className="theories-label">Finals Reviewer:</span>
+                      <Link to={`/finals#${reviewerAnchor}`} className="theory-tag">
+                        Read the arranged notes &rarr;
+                      </Link>
                     </div>
                   )}
                 </div>

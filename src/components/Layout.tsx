@@ -5,8 +5,8 @@ import './Layout.css'
 const NAV_ITEMS = [
   { to: '/', label: 'Home', end: true },
   { to: '/syllabus', label: 'Syllabus' },
-  { to: '/reviewer', label: 'Canonical Reviewer' },
-  { to: '/finals', label: 'Finals' },
+  { to: '/reviewer', label: 'Midterms Reviewer' },
+  { to: '/finals', label: 'Finals Reviewer' },
   { to: '/essay-questions', label: 'Possible Essay Exam Questions' },
   { to: '/connections', label: 'Concept Connections' },
   { to: '/essay', label: 'Essay Practice' },
@@ -15,6 +15,7 @@ const NAV_ITEMS = [
 // Pages left out of the nav that can still be found through the search bar
 const HIDDEN_PAGES = [
   { to: '/theory-synthesis', label: 'Theory Synthesis' },
+  { to: '/finals-essay-questions', label: 'Finals Essay Questions' },
 ]
 
 const SEARCH_PAGES = [...NAV_ITEMS, ...HIDDEN_PAGES]

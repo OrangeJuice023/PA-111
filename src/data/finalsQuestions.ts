@@ -1,16 +1,18 @@
+/**
+ * Finals-only source refs. The essay bank is grounded exclusively in the
+ * finals compartment: the raw-notes transcription (`FIN`) and the 12 finals
+ * slide decks (`DECK`). Midterms keys (RS1/CONS/NOTES/REV) were removed so
+ * the two compartments cannot be mixed again.
+ */
 export interface FinalsSourceRef {
-  key: 'FIN' | 'RS1' | 'CONS' | 'NOTES' | 'REV' | 'OTHER';
+  key: 'FIN' | 'DECK';
   page?: string;
 }
 
 /** Readable names for the source keys, shown on the finals essay page. */
 export const FINALS_SOURCE_LABELS: Record<FinalsSourceRef['key'], string> = {
   FIN: 'Finals Raw Notes',
-  RS1: 'Reading Set 1',
-  CONS: 'Consolidated Notes',
-  NOTES: 'Lecture Notes',
-  REV: 'Senior Exam Reviewer',
-  OTHER: 'Other',
+  DECK: 'Finals Slide Deck',
 };
 
 export interface FinalsEssayQuestion {
@@ -42,8 +44,8 @@ The *brain metaphor* adds the learning dimension: the agency should function as 
 
 The prescription is threefold. First, differentiate structure by task: keep machine discipline for routine transactions, but create adhocratic project teams for novel mandates. Second, install genuine feedback loops — after-action reviews where frontline staff can challenge the SOP itself, not just their compliance with it. Third, attend to the organism's needs: tenure security during transitions, recognition for adaptation, and involvement that converts passive cogs into sensors. The limitation is that metaphors illuminate by obscuring: the organism lens can blind leaders to power struggles better seen through the political-systems metaphor, so a multi-lens check should follow.`,
     sources: [
-      { key: 'FIN', page: 'Metaphors slides: machine, organism, brain (pp. 1–11)' },
-      { key: 'REV', page: 'April 14 notes on cultural/political systems, psychic prisons, domination (p. 17)' },
+      { key: 'FIN', page: 'Metaphors notes: machine, organism, brain (pp. 1–11)' },
+      { key: 'DECK', page: '[PA 111] 1 Organizational Metaphors.pdf — political systems, psychic prisons, domination, flux (raw notes pp. 12–20)' },
     ]
   },
   {
@@ -106,8 +108,8 @@ The cautionary tales on *cultural analysis* sharpen the lesson. McNamara set Vie
 
 The remedy is to work with the culture's own logic. First, diagnose before prescribing: observe behavioral regularities, group norms, espoused values, rules of the game, and shared meanings to find which assumptions the reform violates. Second, recruit the veteran carriers of the culture as co-designers, converting the informal channel from a bypass into a transmission belt. Third, create shared learning experiences — pilot units where the new way visibly solves a problem the veterans themselves feel — because assumptions change only when a new response works well enough to be considered valid. Targets imposed from above teach compliance; targets co-owned through experience can teach culture.`,
     sources: [
-      { key: 'FIN', page: 'Schein (1993) slides: definition, glue/compass, cultural analysis (pp. 28–31)' },
-      { key: 'RS1', page: 'Schein, Organizational Culture and Leadership (1985)' },
+      { key: 'FIN', page: 'Schein (1993) notes: definition, glue/compass, cultural analysis (pp. 28–31)' },
+      { key: 'DECK', page: '[PA 111] 4 Defining Organizational Culture.pdf' },
     ]
   },
   {
